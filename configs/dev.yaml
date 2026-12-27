@@ -1,0 +1,16 @@
+
+project:
+  name: adstream-analytics
+  environment: dev
+
+dataset:
+  name: criteo_attribution
+  url: https://huggingface.co/datasets/criteo/criteo-attribution-dataset/resolve/904188a63cbad78bee43cd26ff5ee4ac77903986/criteo_attribution_dataset.tsv.gz
+
+storage:
+  base_path: /Volumes/workspace/adstream_ops
+
+  landing: /Volumes/workspace/adstream_ops/landing/criteo_attribution
+  bronze: /Volumes/workspace/adstream_ops/bronze
+  silver: /Volumes/workspace/adstream_ops/silver
+  gold: /Volumes/workspace/adstream_ops/gold
